@@ -22,6 +22,17 @@ const playerSchema = new mongoose.Schema({
         type: String,
         required: [true, 'Password is required'],
         minlength: [8, 'Password must contain at least 8 Characters']
+    },
+    kills: {
+        type: Number,
+        default: 0,
+        min: [0, 'Kills cannot be below 0'],
+
+    },
+    deaths: {
+        type: Number,
+        default: 0,
+        min: [0, 'Death cannot be below 0']
     }
 },{
     timestamps: true
